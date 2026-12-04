@@ -1,0 +1,3 @@
+{
+  "rewrites": [{ "source": "/", "destination": "/Sreehari_Demo_Store.html" }]
+}
